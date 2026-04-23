@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAA Tree Project - Binary Search Tree</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <h1>Binary Search Tree Visualizer</h1>
+      <p>DAA mini project with insertion, deletion, search, and traversals.</p>
+    </header>
+
+    <section class="panel controls">
+      <h2>Operations</h2>
+
+      <div class="row">
+        <label for="valueInput">Value</label>
+        <input id="valueInput" type="number" placeholder="Enter number" />
+      </div>
+
+      <div class="buttons">
+        <button id="insertBtn">Insert</button>
+        <button id="deleteBtn">Delete</button>
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn" class="secondary">Clear Tree</button>
+      </div>
+
+      <div class="buttons">
+        <button id="inorderBtn" class="secondary">Inorder</button>
+        <button id="preorderBtn" class="secondary">Preorder</button>
+        <button id="postorderBtn" class="secondary">Postorder</button>
+      </div>
+
+      <p id="status" class="status">Ready.</p>
+      <p id="result" class="result"></p>
+    </section>
+
+    <section class="panel visual">
+      <h2>Tree View</h2>
+      <div id="treeContainer" class="tree-container"></div>
+    </section>
+
+    <section class="panel complexity">
+      <h2>Time Complexity (BST)</h2>
+      <ul>
+        <li>Insert: O(h), average O(log n), worst O(n)</li>
+        <li>Delete: O(h), average O(log n), worst O(n)</li>
+        <li>Search: O(h), average O(log n), worst O(n)</li>
+        <li>Traversals: O(n)</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
